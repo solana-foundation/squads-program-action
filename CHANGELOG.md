@@ -16,6 +16,7 @@ release.
 ### Security
 
 - Updated vulnerable dependencies and overrode `undici` to 6.29.1 (#59).
+- Updated `ws` to 8.23.2 to fix CVE-2026-140009.
 
 ### Internal
 
@@ -23,5 +24,5 @@ release.
   a 7-day Dependabot cooldown (#63).
 - Added end-to-end tests that compare transactions and failure paths against
   recorded golden output (#60).
-- Updated README examples to reference
+- Updated the usage examples to reference
   `solana-foundation/squads-program-action@v0.5.2`.
