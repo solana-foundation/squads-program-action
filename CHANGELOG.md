@@ -13,11 +13,6 @@ release.
   `getMinimumBalanceForRentExemption`, which Agave rejects. It now defaults to
   `finalized`, which kit leaves out of the request.
 
-### Internal
-
-- Updated the usage examples to reference
-  `solana-foundation/squads-program-action@v0.5.3`.
-
 ## v0.5.2
 
 ### Changed
