@@ -4,6 +4,15 @@ All notable changes to this action are documented in this file. Versions match
 the release tags (`vX.Y.Z`); the `v0` tag always points at the latest `v0.x`
 release.
 
+## v0.5.3
+
+### Fixed
+
+- Program metadata updates that grow the IDL failed with "missing field
+  commitment": the RPC client sent an empty config to
+  `getMinimumBalanceForRentExemption`, which Agave rejects. It now defaults to
+  `finalized`, which kit leaves out of the request.
+
 ## v0.5.2
 
 ### Changed
